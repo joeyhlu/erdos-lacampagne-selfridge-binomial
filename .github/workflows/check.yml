@@ -1,0 +1,25 @@
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    name: Re-check the note
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The list of exceptional binomial coefficients, three independent ways
+        run: python check_lpf.py
+      - name: The examples of part 2
+        run: python check_deficit.py
+      - name: The search program reproduces the list for k < 131072
+        run: |
+          gcc -O2 -fopenmp -o els els.c
+          ./els 2 131072 64 99 0 13 | tee search.txt
+          python compare_search.py search.txt exceptions_bound13.csv 131072
