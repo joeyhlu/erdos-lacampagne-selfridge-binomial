@@ -2,7 +2,7 @@
 
 In *Estimates of the least prime factor of a binomial coefficient* (Math. Comp. 61 (1993),
 215–224) P. Erdős, C. B. Lacampagne and J. L. Selfridge study the least prime factor p of the
-binomial coefficient C(N, k) for N ≥ 2k. Two of the conjectures in that paper can be settled:
+binomial coefficient C(N, k) for N ≥ 2k. Two of the conjectures in that paper can be settled: 
 
 1. **False.** They conjectured that only four binomial coefficients have p > N/k and p > 17.
    There are at least seven: C(57074, 22050) and C(57075, 22050) have least prime factor 23, and
@@ -18,6 +18,7 @@ have p = 19 and 23, and no counterexample to it was found.
 standard library. The statements of the two conjectures were taken from secondary sources, not
 from the paper itself: see [What was checked and what was not](#what-was-checked-and-what-was-not).
 
+Paper link: https://www.jstor.org/stable/a1f9a679-32e6-3c0c-b213-4a5bd8e0c029?googleloggedin=true&seq=2
 *26 November 2026.*
 
 ## 1. Exceptional binomial coefficients with least prime factor above 17
